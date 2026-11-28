@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-28T11:06:00.689Z",
-  "stars": 1925,
-  "followers": 186,
-  "pullRequests": 1813,
-  "pullRequestsMerged": 1704,
+  "generatedAt": "2026-11-28T17:02:03.628Z",
+  "stars": 1927,
+  "followers": 187,
+  "pullRequests": 1814,
+  "pullRequestsMerged": 1705,
   "contributedTo": 38,
-  "contributions": 8706,
+  "contributions": 8713,
   "calendar": [
     [
       [
@@ -1594,7 +1594,7 @@
       ],
       [
         "2026-11-28",
-        7
+        14
       ]
     ]
   ],
@@ -1602,47 +1602,47 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.6736567158004535
+      "share": 0.6733195944492958
     },
     {
       "name": "Rust",
       "color": "#dea584",
-      "share": 0.1327379128807602
+      "share": 0.13295735878135076
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "share": 0.04288816564913351
+      "share": 0.0428666402352778
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "share": 0.03694883917692807
+      "share": 0.0369404350040287
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "share": 0.022886587975084347
+      "share": 0.022875101280084634
     },
     {
       "name": "Kotlin",
       "color": "#A97BFF",
-      "share": 0.01513407612156274
+      "share": 0.015169545076792842
     }
   ],
-  "releaseDownloads": 77893,
+  "releaseDownloads": 77515,
   "topDownloads": [
     {
       "repo": "enmity-mod/tweak",
-      "downloads": 70682
+      "downloads": 70700
     },
     {
       "repo": "marioparaschiv/unbound",
-      "downloads": 4041
+      "downloads": 3643
     },
     {
       "repo": "enmity-mod/patcher",
-      "downloads": 2469
+      "downloads": 2470
     },
     {
       "repo": "kernel-addons/pc-compat",
@@ -1667,7 +1667,7 @@
     },
     {
       "repo": "Danny-Dasilva/CycleTLS",
-      "stars": 1538
+      "stars": 1537
     },
     {
       "repo": "sardanioss/httpcloak",
