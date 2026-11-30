@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-30T05:02:22.362Z",
-  "stars": 1937,
+  "generatedAt": "2026-11-30T11:02:49.388Z",
+  "stars": 1939,
   "followers": 187,
-  "pullRequests": 1820,
+  "pullRequests": 1822,
   "pullRequestsMerged": 1710,
   "contributedTo": 38,
-  "contributions": 8725,
+  "contributions": 8729,
   "calendar": [
     [
       [
@@ -1574,7 +1574,7 @@
       ],
       [
         "2026-11-30",
-        3
+        7
       ]
     ]
   ],
@@ -1582,43 +1582,43 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.6715968145863852
+      "share": 0.6715357055625322
     },
     {
       "name": "Rust",
       "color": "#dea584",
-      "share": 0.13346008693586225
+      "share": 0.1335014078527095
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "share": 0.04272950944684727
+      "share": 0.042725621461443965
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "share": 0.03682226220230536
+      "share": 0.03681891172110835
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "share": 0.022801923614264565
+      "share": 0.02279984885264602
     },
     {
       "name": "Kotlin",
       "color": "#A97BFF",
-      "share": 0.015121017558305375
+      "share": 0.015119641687243177
     }
   ],
-  "releaseDownloads": 78692,
+  "releaseDownloads": 78838,
   "topDownloads": [
     {
       "repo": "enmity-mod/tweak",
-      "downloads": 70847
+      "downloads": 70861
     },
     {
       "repo": "marioparaschiv/unbound",
-      "downloads": 4669
+      "downloads": 4801
     },
     {
       "repo": "enmity-mod/patcher",
@@ -1635,7 +1635,7 @@
   ],
   "externalMergedPrs": 23,
   "externalRepos": 17,
-  "externalRepoStars": 16798,
+  "externalRepoStars": 16799,
   "topExternalRepos": [
     {
       "repo": "raycast/extensions",

@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-11-30T05:00:47.558Z",
+  "generatedAt": "2026-11-30T11:00:16.732Z",
   "timeZone": "Europe/London",
-  "sessions": 4273,
+  "sessions": 4277,
   "sessionsBySource": {
-    "pi": 3129,
+    "pi": 3133,
     "claude-code": 1144
   },
   "firstSessionAt": "2026-10-04T03:43:18.711Z",
-  "activeDays": 56,
-  "agentTurns": 297842,
-  "toolCalls": 329880,
+  "activeDays": 57,
+  "agentTurns": 298342,
+  "toolCalls": 330394,
   "tools": {
-    "bash": 214236,
-    "read": 37983,
-    "edit": 32397,
-    "write": 16630,
-    "codemode": 10032,
-    "mcp__t3-code__preview_evaluate": 4002,
-    "mcp__t3-code__preview_snapshot": 1399,
-    "tool_search": 1308,
-    "mcp__t3-code__preview_act": 1036,
+    "bash": 214614,
+    "read": 38015,
+    "edit": 32441,
+    "write": 16660,
+    "codemode": 10038,
+    "mcp__t3-code__preview_evaluate": 4009,
+    "mcp__t3-code__preview_snapshot": 1401,
+    "tool_search": 1312,
+    "mcp__t3-code__preview_act": 1040,
     "mcp__linear__save_issue": 1033,
     "mcp__linear__get_issue": 802,
-    "mcp__t3-code__preview_open": 782
+    "mcp__t3-code__preview_open": 783
   },
   "tokens": {
-    "input": 16398787,
-    "output": 172936975,
-    "cacheRead": 43787114856,
-    "cacheWrite": 604541233,
-    "total": 44580991851
+    "input": 16399869,
+    "output": 173217499,
+    "cacheRead": 43854784113,
+    "cacheWrite": 605170454,
+    "total": 44649571935
   },
   "modelTurns": {
-    "claude-opus-5-5": 278615,
+    "claude-opus-5-5": 279115,
     "claude-haiku-5-5": 7038,
     "claude-sonnet-5-5": 4625,
     "deepseek-v4.1-flash": 4149,
@@ -63,10 +63,10 @@
       2071,
       1750,
       1215,
-      1389,
-      1697,
-      3838,
-      1322,
+      1425,
+      1895,
+      4099,
+      1327,
       690,
       1222,
       1176,
@@ -237,10 +237,10 @@
       1569
     ]
   ],
-  "gitCommits": 6299,
-  "gitPushes": 3575,
-  "prsOpened": 1326,
+  "gitCommits": 6303,
+  "gitPushes": 3578,
+  "prsOpened": 1329,
   "subagents": 1226,
   "longestSessionMs": 16160951,
-  "agentMs": 4837591494
+  "agentMs": 4850122561
 }
