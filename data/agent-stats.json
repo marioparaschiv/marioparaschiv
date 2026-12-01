@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-12-01T17:03:45.717Z",
+  "generatedAt": "2026-12-01T23:04:09.669Z",
   "timeZone": "Europe/London",
-  "sessions": 4300,
+  "sessions": 4321,
   "sessionsBySource": {
-    "pi": 3156,
+    "pi": 3177,
     "claude-code": 1144
   },
   "firstSessionAt": "2026-10-04T03:43:18.711Z",
   "activeDays": 58,
-  "agentTurns": 299722,
-  "toolCalls": 331799,
+  "agentTurns": 300908,
+  "toolCalls": 333035,
   "tools": {
-    "bash": 215606,
-    "read": 38129,
-    "edit": 32609,
-    "write": 16716,
-    "codemode": 10060,
+    "bash": 216527,
+    "read": 38271,
+    "edit": 32678,
+    "write": 16745,
+    "codemode": 10086,
     "mcp__t3-code__preview_evaluate": 4009,
-    "mcp__t3-code__preview_snapshot": 1401,
-    "tool_search": 1324,
-    "mcp__t3-code__preview_act": 1040,
+    "mcp__t3-code__preview_snapshot": 1405,
+    "tool_search": 1333,
+    "mcp__t3-code__preview_act": 1043,
     "mcp__linear__save_issue": 1033,
     "mcp__linear__get_issue": 802,
-    "mcp__t3-code__preview_open": 783
+    "mcp__t3-code__preview_open": 784
   },
   "tokens": {
-    "input": 16402999,
-    "output": 174124190,
-    "cacheRead": 43984085701,
-    "cacheWrite": 607673754,
-    "total": 44782286644
+    "input": 16405507,
+    "output": 175049142,
+    "cacheRead": 44091857248,
+    "cacheWrite": 610241715,
+    "total": 44893553612
   },
   "modelTurns": {
-    "claude-opus-5-5": 280495,
+    "claude-opus-5-5": 281681,
     "claude-haiku-5-5": 7038,
     "claude-sonnet-5-5": 4625,
     "deepseek-v4.1-flash": 4149,
@@ -98,13 +98,13 @@
       1630,
       966,
       1625,
-      2705,
-      4860,
-      4016,
-      1745,
+      2751,
+      5197,
+      4111,
+      2215,
       1441,
-      915,
-      787
+      1135,
+      805
     ],
     [
       1101,
@@ -237,10 +237,10 @@
       1569
     ]
   ],
-  "gitCommits": 6320,
-  "gitPushes": 3598,
-  "prsOpened": 1336,
+  "gitCommits": 6332,
+  "gitPushes": 3608,
+  "prsOpened": 1342,
   "subagents": 1226,
   "longestSessionMs": 16160951,
-  "agentMs": 4882427946
+  "agentMs": 4900900847
 }

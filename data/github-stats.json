@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-01T17:05:36.116Z",
-  "stars": 1946,
+  "generatedAt": "2026-12-01T23:05:54.569Z",
+  "stars": 1947,
   "followers": 187,
-  "pullRequests": 1829,
-  "pullRequestsMerged": 1717,
+  "pullRequests": 1836,
+  "pullRequestsMerged": 1718,
   "contributedTo": 38,
-  "contributions": 8761,
+  "contributions": 8772,
   "calendar": [
     [
       [
@@ -1578,7 +1578,11 @@
       ],
       [
         "2026-12-01",
-        19
+        30
+      ],
+      [
+        "2026-12-02",
+        0
       ]
     ]
   ],
@@ -1586,43 +1590,43 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.6676824554235217
+      "share": 0.6668451730828135
     },
     {
       "name": "Rust",
       "color": "#dea584",
-      "share": 0.13326989897062494
+      "share": 0.13325518579929055
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "share": 0.04247610525889931
+      "share": 0.04242283967951132
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "share": 0.03850832893405339
+      "share": 0.038453636427624095
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "share": 0.022666698496730472
+      "share": 0.022638274166842356
     },
     {
       "name": "Kotlin",
       "color": "#A97BFF",
-      "share": 0.015209934670187652
+      "share": 0.015235317318364016
     }
   ],
-  "releaseDownloads": 79685,
+  "releaseDownloads": 79803,
   "topDownloads": [
     {
       "repo": "enmity-mod/tweak",
-      "downloads": 70928
+      "downloads": 70943
     },
     {
       "repo": "marioparaschiv/unbound",
-      "downloads": 5574
+      "downloads": 5676
     },
     {
       "repo": "enmity-mod/patcher",
@@ -1639,11 +1643,11 @@
   ],
   "externalMergedPrs": 23,
   "externalRepos": 17,
-  "externalRepoStars": 16804,
+  "externalRepoStars": 16805,
   "topExternalRepos": [
     {
       "repo": "raycast/extensions",
-      "stars": 7860
+      "stars": 7861
     },
     {
       "repo": "Discord-Client-Encyclopedia-Management/Discord3rdparties",
