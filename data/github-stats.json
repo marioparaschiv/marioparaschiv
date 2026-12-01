@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-01T05:04:34.702Z",
-  "stars": 1943,
+  "generatedAt": "2026-12-01T11:03:29.949Z",
+  "stars": 1945,
   "followers": 187,
-  "pullRequests": 1826,
-  "pullRequestsMerged": 1714,
+  "pullRequests": 1829,
+  "pullRequestsMerged": 1717,
   "contributedTo": 38,
-  "contributions": 8743,
+  "contributions": 8751,
   "calendar": [
     [
       [
@@ -1578,7 +1578,7 @@
       ],
       [
         "2026-12-01",
-        1
+        9
       ]
     ]
   ],
@@ -1586,43 +1586,43 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.6706303254577144
+      "share": 0.6706334513208733
     },
     {
       "name": "Rust",
       "color": "#dea584",
-      "share": 0.13352932351249167
+      "share": 0.13352805626044859
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "share": 0.04266424433249476
+      "share": 0.04266383943004056
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "share": 0.03676601982591344
+      "share": 0.03676567090020547
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "share": 0.022767095923251792
+      "share": 0.022766879853492242
     },
     {
       "name": "Kotlin",
       "color": "#A97BFF",
-      "share": 0.015097921694279677
+      "share": 0.015097778408358575
     }
   ],
-  "releaseDownloads": 79149,
+  "releaseDownloads": 79198,
   "topDownloads": [
     {
       "repo": "enmity-mod/tweak",
-      "downloads": 70907
+      "downloads": 70914
     },
     {
       "repo": "marioparaschiv/unbound",
-      "downloads": 5062
+      "downloads": 5104
     },
     {
       "repo": "enmity-mod/patcher",
@@ -1639,7 +1639,7 @@
   ],
   "externalMergedPrs": 23,
   "externalRepos": 17,
-  "externalRepoStars": 16801,
+  "externalRepoStars": 16802,
   "topExternalRepos": [
     {
       "repo": "raycast/extensions",
@@ -1651,7 +1651,7 @@
     },
     {
       "repo": "Danny-Dasilva/CycleTLS",
-      "stars": 1540
+      "stars": 1541
     },
     {
       "repo": "sardanioss/httpcloak",
