@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-01T23:05:54.569Z",
-  "stars": 1947,
+  "generatedAt": "2026-12-02T05:05:21.810Z",
+  "stars": 1946,
   "followers": 187,
-  "pullRequests": 1836,
+  "pullRequests": 1858,
   "pullRequestsMerged": 1718,
   "contributedTo": 38,
-  "contributions": 8772,
+  "contributions": 8800,
   "calendar": [
     [
       [
@@ -1578,11 +1578,11 @@
       ],
       [
         "2026-12-01",
-        30
+        34
       ],
       [
         "2026-12-02",
-        0
+        24
       ]
     ]
   ],
@@ -1590,47 +1590,47 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.6668451730828135
+      "share": 0.6658386788332186
     },
     {
       "name": "Rust",
       "color": "#dea584",
-      "share": 0.13325518579929055
+      "share": 0.13365457499052774
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "share": 0.04242283967951132
+      "share": 0.04235880930797616
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "share": 0.038453636427624095
+      "share": 0.03839559692234958
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "share": 0.022638274166842356
+      "share": 0.022604105376710235
     },
     {
       "name": "Kotlin",
       "color": "#A97BFF",
-      "share": 0.015235317318364016
+      "share": 0.015237963197459582
     }
   ],
-  "releaseDownloads": 79803,
+  "releaseDownloads": 79893,
   "topDownloads": [
     {
       "repo": "enmity-mod/tweak",
-      "downloads": 70943
+      "downloads": 70958
     },
     {
       "repo": "marioparaschiv/unbound",
-      "downloads": 5676
+      "downloads": 5750
     },
     {
       "repo": "enmity-mod/patcher",
-      "downloads": 2473
+      "downloads": 2474
     },
     {
       "repo": "kernel-addons/pc-compat",
@@ -1643,11 +1643,11 @@
   ],
   "externalMergedPrs": 23,
   "externalRepos": 17,
-  "externalRepoStars": 16805,
+  "externalRepoStars": 16808,
   "topExternalRepos": [
     {
       "repo": "raycast/extensions",
-      "stars": 7861
+      "stars": 7864
     },
     {
       "repo": "Discord-Client-Encyclopedia-Management/Discord3rdparties",
@@ -1655,7 +1655,7 @@
     },
     {
       "repo": "Danny-Dasilva/CycleTLS",
-      "stars": 1541
+      "stars": 1542
     },
     {
       "repo": "sardanioss/httpcloak",
