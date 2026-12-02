@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-02T17:02:26.574Z",
-  "stars": 1949,
-  "followers": 187,
-  "pullRequests": 1891,
-  "pullRequestsMerged": 1774,
+  "generatedAt": "2026-12-02T23:04:44.755Z",
+  "stars": 1950,
+  "followers": 188,
+  "pullRequests": 1902,
+  "pullRequestsMerged": 1790,
   "contributedTo": 38,
-  "contributions": 9065,
+  "contributions": 9123,
   "calendar": [
     [
       [
@@ -1582,7 +1582,11 @@
       ],
       [
         "2026-12-02",
-        278
+        336
+      ],
+      [
+        "2026-12-03",
+        0
       ]
     ]
   ],
@@ -1590,43 +1594,43 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.6613357445521542
+      "share": 0.6588592163515665
     },
     {
       "name": "Rust",
       "color": "#dea584",
-      "share": 0.13363786911090378
+      "share": 0.1341508524362035
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "share": 0.0463614793575623
+      "share": 0.04826359988798217
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "share": 0.038136501101737066
+      "share": 0.03799368994835815
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "share": 0.022451238317121654
+      "share": 0.022367164342157367
     },
     {
       "name": "Kotlin",
       "color": "#A97BFF",
-      "share": 0.015143649589776697
+      "share": 0.015281159304215482
     }
   ],
-  "releaseDownloads": 80045,
+  "releaseDownloads": 80153,
   "topDownloads": [
     {
       "repo": "enmity-mod/tweak",
-      "downloads": 70982
+      "downloads": 71006
     },
     {
       "repo": "marioparaschiv/unbound",
-      "downloads": 5873
+      "downloads": 5955
     },
     {
       "repo": "enmity-mod/patcher",
@@ -1638,12 +1642,12 @@
     },
     {
       "repo": "marioparaschiv/sideload-fix",
-      "downloads": 82
+      "downloads": 84
     }
   ],
   "externalMergedPrs": 23,
   "externalRepos": 17,
-  "externalRepoStars": 16813,
+  "externalRepoStars": 16815,
   "topExternalRepos": [
     {
       "repo": "raycast/extensions",
@@ -1659,7 +1663,7 @@
     },
     {
       "repo": "sardanioss/httpcloak",
-      "stars": 1398
+      "stars": 1399
     },
     {
       "repo": "aiko-chan-ai/discord.js-selfbot-v13",
