@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-02T11:06:25.250Z",
-  "stars": 1946,
+  "generatedAt": "2026-12-02T17:02:26.574Z",
+  "stars": 1949,
   "followers": 187,
-  "pullRequests": 1884,
-  "pullRequestsMerged": 1718,
+  "pullRequests": 1891,
+  "pullRequestsMerged": 1774,
   "contributedTo": 38,
-  "contributions": 8827,
+  "contributions": 9065,
   "calendar": [
     [
       [
@@ -1578,11 +1578,11 @@
       ],
       [
         "2026-12-01",
-        34
+        45
       ],
       [
         "2026-12-02",
-        51
+        278
       ]
     ]
   ],
@@ -1590,51 +1590,51 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.6651473688311182
+      "share": 0.6613357445521542
     },
     {
       "name": "Rust",
       "color": "#dea584",
-      "share": 0.1341366222133345
+      "share": 0.13363786911090378
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "share": 0.0423148300837548
+      "share": 0.0463614793575623
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "share": 0.03835573252120734
+      "share": 0.038136501101737066
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "share": 0.022580636562668326
+      "share": 0.022451238317121654
     },
     {
       "name": "Kotlin",
       "color": "#A97BFF",
-      "share": 0.015230930374044008
+      "share": 0.015143649589776697
     }
   ],
-  "releaseDownloads": 79956,
+  "releaseDownloads": 80045,
   "topDownloads": [
     {
       "repo": "enmity-mod/tweak",
-      "downloads": 70972
+      "downloads": 70982
     },
     {
       "repo": "marioparaschiv/unbound",
-      "downloads": 5796
+      "downloads": 5873
     },
     {
       "repo": "enmity-mod/patcher",
-      "downloads": 2476
+      "downloads": 2477
     },
     {
       "repo": "kernel-addons/pc-compat",
-      "downloads": 178
+      "downloads": 179
     },
     {
       "repo": "marioparaschiv/sideload-fix",
@@ -1643,11 +1643,11 @@
   ],
   "externalMergedPrs": 23,
   "externalRepos": 17,
-  "externalRepoStars": 16810,
+  "externalRepoStars": 16813,
   "topExternalRepos": [
     {
       "repo": "raycast/extensions",
-      "stars": 7866
+      "stars": 7868
     },
     {
       "repo": "Discord-Client-Encyclopedia-Management/Discord3rdparties",
