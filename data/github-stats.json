@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-02T23:04:44.755Z",
-  "stars": 1950,
+  "generatedAt": "2026-12-03T05:01:52.226Z",
+  "stars": 1951,
   "followers": 188,
   "pullRequests": 1902,
   "pullRequestsMerged": 1790,
   "contributedTo": 38,
-  "contributions": 9123,
+  "contributions": 9126,
   "calendar": [
     [
       [
@@ -1582,11 +1582,11 @@
       ],
       [
         "2026-12-02",
-        336
+        337
       ],
       [
         "2026-12-03",
-        0
+        2
       ]
     ]
   ],
@@ -1594,47 +1594,47 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.6588592163515665
+      "share": 0.6587491666339426
     },
     {
       "name": "Rust",
       "color": "#dea584",
-      "share": 0.1341508524362035
+      "share": 0.13436385281806698
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "share": 0.04826359988798217
+      "share": 0.048255538384997354
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "share": 0.03799368994835815
+      "share": 0.03798734383564311
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "share": 0.022367164342157367
+      "share": 0.022363428338988838
     },
     {
       "name": "Kotlin",
       "color": "#A97BFF",
-      "share": 0.015281159304215482
+      "share": 0.01527860688144494
     }
   ],
-  "releaseDownloads": 80153,
+  "releaseDownloads": 80256,
   "topDownloads": [
     {
       "repo": "enmity-mod/tweak",
-      "downloads": 71006
+      "downloads": 71023
     },
     {
       "repo": "marioparaschiv/unbound",
-      "downloads": 5955
+      "downloads": 6040
     },
     {
       "repo": "enmity-mod/patcher",
-      "downloads": 2477
+      "downloads": 2478
     },
     {
       "repo": "kernel-addons/pc-compat",
@@ -1647,7 +1647,7 @@
   ],
   "externalMergedPrs": 23,
   "externalRepos": 17,
-  "externalRepoStars": 16815,
+  "externalRepoStars": 16816,
   "topExternalRepos": [
     {
       "repo": "raycast/extensions",
@@ -1667,7 +1667,7 @@
     },
     {
       "repo": "aiko-chan-ai/discord.js-selfbot-v13",
-      "stars": 1232
+      "stars": 1233
     }
   ]
 }
