@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-03T05:01:52.226Z",
+  "generatedAt": "2026-12-03T11:05:59.317Z",
   "stars": 1951,
   "followers": 188,
   "pullRequests": 1902,
-  "pullRequestsMerged": 1790,
+  "pullRequestsMerged": 1791,
   "contributedTo": 38,
-  "contributions": 9126,
+  "contributions": 9128,
   "calendar": [
     [
       [
@@ -1586,7 +1586,7 @@
       ],
       [
         "2026-12-03",
-        2
+        4
       ]
     ]
   ],
@@ -1594,43 +1594,43 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.6587491666339426
+      "share": 0.6582811958756127
     },
     {
       "name": "Rust",
       "color": "#dea584",
-      "share": 0.13436385281806698
+      "share": 0.1352185555081545
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "share": 0.048255538384997354
+      "share": 0.04822125799113055
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "share": 0.03798734383564311
+      "share": 0.037960357894708203
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "share": 0.022363428338988838
+      "share": 0.02234754151734453
     },
     {
       "name": "Kotlin",
       "color": "#A97BFF",
-      "share": 0.01527860688144494
+      "share": 0.01511378398770215
     }
   ],
-  "releaseDownloads": 80256,
+  "releaseDownloads": 80336,
   "topDownloads": [
     {
       "repo": "enmity-mod/tweak",
-      "downloads": 71023
+      "downloads": 71042
     },
     {
       "repo": "marioparaschiv/unbound",
-      "downloads": 6040
+      "downloads": 6101
     },
     {
       "repo": "enmity-mod/patcher",
@@ -1647,11 +1647,11 @@
   ],
   "externalMergedPrs": 23,
   "externalRepos": 17,
-  "externalRepoStars": 16816,
+  "externalRepoStars": 16817,
   "topExternalRepos": [
     {
       "repo": "raycast/extensions",
-      "stars": 7868
+      "stars": 7867
     },
     {
       "repo": "Discord-Client-Encyclopedia-Management/Discord3rdparties",
@@ -1663,7 +1663,7 @@
     },
     {
       "repo": "sardanioss/httpcloak",
-      "stars": 1399
+      "stars": 1401
     },
     {
       "repo": "aiko-chan-ai/discord.js-selfbot-v13",
