@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-04T11:02:30.493Z",
-  "stars": 1954,
+  "generatedAt": "2026-12-04T17:03:13.748Z",
+  "stars": 1955,
   "followers": 188,
   "pullRequests": 1921,
   "pullRequestsMerged": 1810,
   "contributedTo": 38,
-  "contributions": 9180,
+  "contributions": 9199,
   "calendar": [
     [
       [
@@ -1590,7 +1590,7 @@
       ],
       [
         "2026-12-04",
-        12
+        31
       ]
     ]
   ],
@@ -1598,43 +1598,43 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.6572705506718515
+      "share": 0.6557565035208016
     },
     {
       "name": "Rust",
       "color": "#dea584",
-      "share": 0.13528530350250026
+      "share": 0.1366711413816289
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "share": 0.049631111149238454
+      "share": 0.049623838103388905
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "share": 0.03769067586298177
+      "share": 0.03760385398977726
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "share": 0.022147533480913383
+      "share": 0.022096515814086108
     },
     {
       "name": "Kotlin",
       "color": "#A97BFF",
-      "share": 0.01500477068377713
+      "share": 0.014995516499721197
     }
   ],
-  "releaseDownloads": 80829,
+  "releaseDownloads": 81027,
   "topDownloads": [
     {
       "repo": "enmity-mod/tweak",
-      "downloads": 71111
+      "downloads": 71148
     },
     {
       "repo": "marioparaschiv/unbound",
-      "downloads": 6516
+      "downloads": 6677
     },
     {
       "repo": "enmity-mod/patcher",
@@ -1651,11 +1651,11 @@
   ],
   "externalMergedPrs": 23,
   "externalRepos": 17,
-  "externalRepoStars": 16824,
+  "externalRepoStars": 16825,
   "topExternalRepos": [
     {
       "repo": "raycast/extensions",
-      "stars": 7868
+      "stars": 7869
     },
     {
       "repo": "Discord-Client-Encyclopedia-Management/Discord3rdparties",
@@ -1671,7 +1671,7 @@
     },
     {
       "repo": "aiko-chan-ai/discord.js-selfbot-v13",
-      "stars": 1233
+      "stars": 1232
     }
   ]
 }
