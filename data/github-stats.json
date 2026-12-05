@@ -1,42 +1,12 @@
 {
-  "generatedAt": "2026-12-05T17:04:19.978Z",
+  "generatedAt": "2026-12-05T23:04:33.608Z",
   "stars": 1953,
   "followers": 188,
-  "pullRequests": 1939,
-  "pullRequestsMerged": 1827,
+  "pullRequests": 1942,
+  "pullRequestsMerged": 1830,
   "contributedTo": 37,
-  "contributions": 9243,
+  "contributions": 9253,
   "calendar": [
-    [
-      [
-        "2025-11-30",
-        5
-      ],
-      [
-        "2025-12-01",
-        0
-      ],
-      [
-        "2025-12-02",
-        0
-      ],
-      [
-        "2025-12-03",
-        0
-      ],
-      [
-        "2025-12-04",
-        2
-      ],
-      [
-        "2025-12-05",
-        2
-      ],
-      [
-        "2025-12-06",
-        1
-      ]
-    ],
     [
       [
         "2025-12-07",
@@ -1594,7 +1564,13 @@
       ],
       [
         "2026-12-05",
-        31
+        41
+      ]
+    ],
+    [
+      [
+        "2026-12-06",
+        0
       ]
     ]
   ],
@@ -1602,43 +1578,43 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.6436106326311305
+      "share": 0.6412918773019932
     },
     {
       "name": "Rust",
       "color": "#dea584",
-      "share": 0.13764245416921522
+      "share": 0.14530146056111393
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "share": 0.05567593113899119
+      "share": 0.055718490541030216
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "share": 0.0394510151586298
+      "share": 0.039324282129112056
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "share": 0.021687245868994433
+      "share": 0.02160911257786551
     },
     {
       "name": "Kotlin",
       "color": "#A97BFF",
-      "share": 0.01488197782218622
+      "share": 0.014813468611502255
     }
   ],
-  "releaseDownloads": 81507,
+  "releaseDownloads": 81668,
   "topDownloads": [
     {
       "repo": "enmity-mod/tweak",
-      "downloads": 71218
+      "downloads": 71237
     },
     {
       "repo": "marioparaschiv/unbound",
-      "downloads": 7075
+      "downloads": 7217
     },
     {
       "repo": "enmity-mod/patcher",
@@ -1655,7 +1631,7 @@
   ],
   "externalMergedPrs": 23,
   "externalRepos": 17,
-  "externalRepoStars": 16825,
+  "externalRepoStars": 16826,
   "topExternalRepos": [
     {
       "repo": "raycast/extensions",
@@ -1663,7 +1639,7 @@
     },
     {
       "repo": "Discord-Client-Encyclopedia-Management/Discord3rdparties",
-      "stars": 2696
+      "stars": 2697
     },
     {
       "repo": "Danny-Dasilva/CycleTLS",
