@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-06T05:04:53.566Z",
+  "generatedAt": "2026-12-06T11:03:54.618Z",
   "timeZone": "Europe/London",
-  "sessions": 4557,
+  "sessions": 4558,
   "sessionsBySource": {
-    "pi": 3412,
+    "pi": 3413,
     "claude-code": 1145
   },
   "firstSessionAt": "2026-10-04T03:43:18.711Z",
   "activeDays": 63,
-  "agentTurns": 321178,
-  "toolCalls": 353898,
+  "agentTurns": 321269,
+  "toolCalls": 353985,
   "tools": {
-    "bash": 232472,
-    "read": 39720,
-    "edit": 34244,
-    "write": 17660,
+    "bash": 232532,
+    "read": 39732,
+    "edit": 34251,
+    "write": 17664,
     "codemode": 10297,
     "mcp__t3-code__preview_evaluate": 4113,
     "tool_search": 1450,
@@ -25,14 +25,14 @@
     "mcp__t3-code__preview_open": 788
   },
   "tokens": {
-    "input": 16993978,
-    "output": 188055614,
-    "cacheRead": 46719609181,
-    "cacheWrite": 648510608,
-    "total": 47573169381
+    "input": 16994182,
+    "output": 188117089,
+    "cacheRead": 46730926603,
+    "cacheWrite": 648756092,
+    "total": 47584793966
   },
   "modelTurns": {
-    "claude-opus-5-5": 301459,
+    "claude-opus-5-5": 301550,
     "claude-haiku-5-5": 7038,
     "claude-sonnet-5-5": 4732,
     "deepseek-v4.1-flash": 4149,
@@ -217,12 +217,12 @@
       983,
       1248,
       1064,
-      765,
+      779,
       712,
       1668,
       1380,
       1968,
-      2269,
+      2346,
       1859,
       1533,
       2816,
@@ -243,5 +243,5 @@
   "prsOpened": 1404,
   "subagents": 1336,
   "longestSessionMs": 22671548,
-  "agentMs": 5314395242
+  "agentMs": 5316774903
 }
