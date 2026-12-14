@@ -7,6 +7,7 @@
 
 ### highlights
 
+- **[astral](https://astral.llc)**: native client mod for discord's rust rewrite on ios and android, with lua plugins.
 - **[unbound](https://unbound.rip)**: cross-platform discord mobile modification focused on control, stability, and customisation.
 - **[enmity](https://github.com/enmity-mod)**: the first discord mod on ios. 69k+ downloads, since superseded by unbound.
 - **telecord**: every discord and telegram chat in one real-time feed you can read, search and reply from.
