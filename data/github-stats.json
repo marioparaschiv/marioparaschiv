@@ -1,42 +1,12 @@
 {
-  "generatedAt": "2026-12-06T11:05:32.284Z",
-  "stars": 1958,
-  "followers": 188,
-  "pullRequests": 1944,
-  "pullRequestsMerged": 1831,
-  "contributedTo": 37,
-  "contributions": 9271,
+  "generatedAt": "2026-12-17T15:41:43.950Z",
+  "stars": 2041,
+  "followers": 191,
+  "pullRequests": 1923,
+  "pullRequestsMerged": 1802,
+  "contributedTo": 35,
+  "contributions": 9524,
   "calendar": [
-    [
-      [
-        "2025-12-07",
-        1
-      ],
-      [
-        "2025-12-08",
-        0
-      ],
-      [
-        "2025-12-09",
-        1
-      ],
-      [
-        "2025-12-10",
-        0
-      ],
-      [
-        "2025-12-11",
-        0
-      ],
-      [
-        "2025-12-12",
-        3
-      ],
-      [
-        "2025-12-13",
-        4
-      ]
-    ],
     [
       [
         "2025-12-14",
@@ -1350,7 +1320,7 @@
       ],
       [
         "2026-10-16",
-        112
+        111
       ],
       [
         "2026-10-17",
@@ -1384,7 +1354,7 @@
       ],
       [
         "2026-10-24",
-        7
+        6
       ]
     ],
     [
@@ -1394,7 +1364,7 @@
       ],
       [
         "2026-10-26",
-        355
+        354
       ],
       [
         "2026-10-27",
@@ -1420,11 +1390,11 @@
     [
       [
         "2026-11-01",
-        55
+        54
       ],
       [
         "2026-11-02",
-        69
+        96
       ],
       [
         "2026-11-03",
@@ -1450,15 +1420,15 @@
     [
       [
         "2026-11-08",
-        359
+        82
       ],
       [
         "2026-11-09",
-        111
+        63
       ],
       [
         "2026-11-10",
-        91
+        90
       ],
       [
         "2026-11-11",
@@ -1534,7 +1504,7 @@
       ],
       [
         "2026-11-28",
-        16
+        15
       ]
     ],
     [
@@ -1556,7 +1526,7 @@
       ],
       [
         "2026-12-03",
-        44
+        43
       ],
       [
         "2026-12-04",
@@ -1570,7 +1540,53 @@
     [
       [
         "2026-12-06",
+        200
+      ],
+      [
+        "2026-12-07",
+        18
+      ],
+      [
+        "2026-12-08",
+        22
+      ],
+      [
+        "2026-12-09",
         17
+      ],
+      [
+        "2026-12-10",
+        20
+      ],
+      [
+        "2026-12-11",
+        5
+      ],
+      [
+        "2026-12-12",
+        141
+      ]
+    ],
+    [
+      [
+        "2026-12-13",
+        19
+      ],
+      [
+        "2026-12-14",
+        17
+      ],
+      [
+        "2026-12-15",
+        11
+      ],
+      [
+        "2026-12-16",
+        47
+      ],
+      [
+        "2026-12-17",
+        77
       ]
     ]
   ],
@@ -1578,80 +1594,80 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.6414453805233934
+      "share": 0.4328095620341211
     },
     {
       "name": "Rust",
       "color": "#dea584",
-      "share": 0.1458670658459573
-    },
-    {
-      "name": "JavaScript",
-      "color": "#f1e05a",
-      "share": 0.05541719579990165
+      "share": 0.2235052923852548
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "share": 0.03918212989336796
+      "share": 0.10541183219776686
+    },
+    {
+      "name": "Assembly",
+      "color": "#6E4C13",
+      "share": 0.05080498686669879
+    },
+    {
+      "name": "JavaScript",
+      "color": "#f1e05a",
+      "share": 0.03836238400052647
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "share": 0.02153099840771222
-    },
-    {
-      "name": "Kotlin",
-      "color": "#A97BFF",
-      "share": 0.014807152455621017
+      "share": 0.0323335787793143
     }
   ],
-  "releaseDownloads": 81871,
+  "releaseDownloads": 85794,
   "topDownloads": [
     {
       "repo": "enmity-mod/tweak",
-      "downloads": 71270
+      "downloads": 72120
     },
     {
       "repo": "marioparaschiv/unbound",
-      "downloads": 7387
+      "downloads": 10437
     },
     {
       "repo": "enmity-mod/patcher",
-      "downloads": 2490
+      "downloads": 2497
     },
     {
       "repo": "kernel-addons/pc-compat",
-      "downloads": 179
+      "downloads": 180
     },
     {
       "repo": "marioparaschiv/sideload-fix",
-      "downloads": 88
+      "downloads": 99
     }
   ],
-  "externalMergedPrs": 23,
+  "externalMergedPrs": 27,
   "externalRepos": 17,
-  "externalRepoStars": 16836,
+  "externalRepoStars": 16959,
   "topExternalRepos": [
     {
       "repo": "raycast/extensions",
-      "stars": 7872
+      "stars": 7899
     },
     {
       "repo": "Discord-Client-Encyclopedia-Management/Discord3rdparties",
-      "stars": 2699
+      "stars": 2715
     },
     {
       "repo": "Danny-Dasilva/CycleTLS",
-      "stars": 1545
+      "stars": 1549
     },
     {
       "repo": "sardanioss/httpcloak",
-      "stars": 1405
+      "stars": 1414
     },
     {
       "repo": "aiko-chan-ai/discord.js-selfbot-v13",
-      "stars": 1232
+      "stars": 1229
     }
   ]
 }
