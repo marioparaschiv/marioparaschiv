@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-17T15:39:59.172Z",
+  "generatedAt": "2026-12-17T17:03:39.124Z",
   "timeZone": "Europe/London",
-  "sessions": 5138,
+  "sessions": 5154,
   "sessionsBySource": {
-    "pi": 3992,
+    "pi": 4008,
     "claude-code": 1146
   },
   "firstSessionAt": "2026-10-04T03:43:18.711Z",
   "activeDays": 74,
-  "agentTurns": 358080,
-  "toolCalls": 393780,
+  "agentTurns": 359887,
+  "toolCalls": 395738,
   "tools": {
-    "bash": 257103,
-    "read": 44607,
-    "edit": 39116,
-    "write": 20511,
-    "codemode": 11456,
+    "bash": 258361,
+    "read": 44771,
+    "edit": 39379,
+    "write": 20734,
+    "codemode": 11482,
     "mcp__t3-code__preview_evaluate": 4135,
-    "tool_search": 1635,
+    "tool_search": 1637,
     "mcp__t3-code__preview_snapshot": 1459,
     "mcp__t3-code__preview_act": 1066,
     "mcp__linear__save_issue": 1033,
@@ -25,15 +25,15 @@
     "mcp__t3-code__preview_open": 795
   },
   "tokens": {
-    "input": 18642214,
-    "output": 216097481,
-    "cacheRead": 51534970146,
-    "cacheWrite": 741136465,
-    "total": 52510846306
+    "input": 18646118,
+    "output": 217631744,
+    "cacheRead": 51827986691,
+    "cacheWrite": 746542410,
+    "total": 52810806963
   },
   "modelTurns": {
-    "claude-opus-5-5": 335541,
-    "claude-haiku-5-5": 7038,
+    "claude-opus-5-5": 337345,
+    "claude-haiku-5-5": 7041,
     "claude-sonnet-5-5": 4807,
     "deepseek-v4.1-flash": 4150,
     "claude-opus-4-8": 2087,
@@ -150,9 +150,9 @@
       2165,
       1366,
       2399,
-      2247,
-      1840,
-      1001,
+      2439,
+      3407,
+      1049,
       1302,
       1471,
       1726,
@@ -239,10 +239,10 @@
       1574
     ]
   ],
-  "gitCommits": 7130,
-  "gitPushes": 4005,
-  "prsOpened": 1452,
+  "gitCommits": 7170,
+  "gitPushes": 4026,
+  "prsOpened": 1465,
   "subagents": 1451,
   "longestSessionMs": 22671548,
-  "agentMs": 5980501058
+  "agentMs": 6014720065
 }
