@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-17T17:05:24.570Z",
-  "stars": 2041,
+  "generatedAt": "2026-12-17T23:03:24.844Z",
+  "stars": 2043,
   "followers": 191,
-  "pullRequests": 1936,
-  "pullRequestsMerged": 1815,
+  "pullRequests": 1940,
+  "pullRequestsMerged": 1821,
   "contributedTo": 35,
-  "contributions": 9538,
+  "contributions": 9546,
   "calendar": [
     [
       [
@@ -1586,7 +1586,11 @@
       ],
       [
         "2026-12-17",
-        91
+        99
+      ],
+      [
+        "2026-12-18",
+        0
       ]
     ]
   ],
@@ -1594,47 +1598,47 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.432819067247457
+      "share": 0.4321346326298963
     },
     {
       "name": "Rust",
       "color": "#dea584",
-      "share": 0.22350154679057682
+      "share": 0.22497250688831114
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "share": 0.10541006566242686
+      "share": 0.10517945481882321
     },
     {
       "name": "Assembly",
       "color": "#6E4C13",
-      "share": 0.050804135455591745
+      "share": 0.05069298872152663
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "share": 0.03836174110773493
+      "share": 0.03827781521865247
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "share": 0.03233303691974891
+      "share": 0.032262300326678095
     }
   ],
-  "releaseDownloads": 85816,
+  "releaseDownloads": 85913,
   "topDownloads": [
     {
       "repo": "enmity-mod/tweak",
-      "downloads": 72122
+      "downloads": 72138
     },
     {
       "repo": "marioparaschiv/unbound",
-      "downloads": 10457
+      "downloads": 10536
     },
     {
       "repo": "enmity-mod/patcher",
-      "downloads": 2497
+      "downloads": 2498
     },
     {
       "repo": "kernel-addons/pc-compat",
@@ -1647,7 +1651,7 @@
   ],
   "externalMergedPrs": 27,
   "externalRepos": 17,
-  "externalRepoStars": 16959,
+  "externalRepoStars": 16960,
   "topExternalRepos": [
     {
       "repo": "raycast/extensions",
