@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-18T05:06:05.352Z",
-  "stars": 2043,
+  "generatedAt": "2026-12-18T11:06:06.871Z",
+  "stars": 2044,
   "followers": 191,
-  "pullRequests": 1948,
-  "pullRequestsMerged": 1832,
+  "pullRequests": 1961,
+  "pullRequestsMerged": 1843,
   "contributedTo": 35,
-  "contributions": 9796,
+  "contributions": 9835,
   "calendar": [
     [
       [
@@ -1590,7 +1590,7 @@
       ],
       [
         "2026-12-18",
-        50
+        89
       ]
     ]
   ],
@@ -1598,47 +1598,47 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.4257909068345031
+      "share": 0.42534594988903934
     },
     {
       "name": "Rust",
       "color": "#dea584",
-      "share": 0.2475945104890956
+      "share": 0.24834742714841593
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "share": 0.10141710073905776
+      "share": 0.10131111857119483
     },
     {
       "name": "Assembly",
       "color": "#6E4C13",
-      "share": 0.049945284122525746
+      "share": 0.049893090661588084
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "share": 0.031786442206315164
+      "share": 0.03175322496751495
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "share": 0.029119816643965075
+      "share": 0.02908938606299591
     }
   ],
-  "releaseDownloads": 86106,
+  "releaseDownloads": 86210,
   "topDownloads": [
     {
       "repo": "enmity-mod/tweak",
-      "downloads": 72203
+      "downloads": 72216
     },
     {
       "repo": "marioparaschiv/unbound",
-      "downloads": 10663
+      "downloads": 10750
     },
     {
       "repo": "enmity-mod/patcher",
-      "downloads": 2498
+      "downloads": 2501
     },
     {
       "repo": "kernel-addons/pc-compat",
@@ -1646,12 +1646,12 @@
     },
     {
       "repo": "marioparaschiv/sideload-fix",
-      "downloads": 99
+      "downloads": 100
     }
   ],
   "externalMergedPrs": 27,
   "externalRepos": 17,
-  "externalRepoStars": 16963,
+  "externalRepoStars": 16964,
   "topExternalRepos": [
     {
       "repo": "raycast/extensions",
@@ -1667,7 +1667,7 @@
     },
     {
       "repo": "sardanioss/httpcloak",
-      "stars": 1415
+      "stars": 1416
     },
     {
       "repo": "aiko-chan-ai/discord.js-selfbot-v13",
