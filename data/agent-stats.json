@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-19T17:04:40.493Z",
+  "generatedAt": "2026-12-19T23:03:56.137Z",
   "timeZone": "Europe/London",
-  "sessions": 5199,
+  "sessions": 5209,
   "sessionsBySource": {
-    "pi": 4053,
+    "pi": 4063,
     "claude-code": 1146
   },
   "firstSessionAt": "2026-10-04T03:43:18.711Z",
-  "activeDays": 75,
-  "agentTurns": 363135,
-  "toolCalls": 399091,
+  "activeDays": 76,
+  "agentTurns": 363447,
+  "toolCalls": 399476,
   "tools": {
-    "bash": 260287,
-    "read": 45101,
-    "edit": 39694,
-    "write": 20924,
-    "codemode": 11752,
+    "bash": 260476,
+    "read": 45177,
+    "edit": 39704,
+    "write": 20943,
+    "codemode": 11772,
     "mcp__t3-code__preview_evaluate": 4135,
-    "tool_search": 1674,
+    "tool_search": 1682,
     "mcp__t3-code__preview_snapshot": 1459,
     "mcp__t3-code__preview_act": 1066,
     "mcp__linear__save_issue": 1033,
@@ -25,11 +25,11 @@
     "mcp__t3-code__preview_open": 795
   },
   "tokens": {
-    "input": 18910405,
-    "output": 219839197,
-    "cacheRead": 52225408271,
+    "input": 21800973,
+    "output": 220197951,
+    "cacheRead": 52259773694,
     "cacheWrite": 754110733,
-    "total": 53218268606
+    "total": 53255883351
   },
   "modelTurns": {
     "claude-opus-5-5": 339411,
@@ -42,10 +42,12 @@
     "swift-qwen4-35b-a3b-abliterated": 896,
     "deepseek-v4.1-flash-free": 534,
     "claude-fable-5": 285,
+    "gemini-4-neon": 232,
     "glm-5.3-flash-free": 216,
     "glm-5.3-flash": 200,
     "qwen4-35b-a3b": 162,
     "claude-haiku-4-5": 104,
+    "gemini-helium": 80,
     "longcat-2.5-preview-free": 8,
     "nemotron-3-ultra-free": 4,
     "minimax-m3.1-flash-free": 4,
@@ -207,10 +209,10 @@
       1119,
       1379,
       1219,
-      842,
-      1559,
-      919,
-      1910
+      884,
+      1625,
+      1090,
+      1943
     ],
     [
       1561,
@@ -244,5 +246,5 @@
   "prsOpened": 1477,
   "subagents": 1468,
   "longestSessionMs": 22671548,
-  "agentMs": 6083565924
+  "agentMs": 6090911003
 }

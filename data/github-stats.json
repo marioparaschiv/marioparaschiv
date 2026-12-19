@@ -1,42 +1,12 @@
 {
-  "generatedAt": "2026-12-19T17:06:39.873Z",
-  "stars": 2047,
+  "generatedAt": "2026-12-19T23:05:34.115Z",
+  "stars": 2049,
   "followers": 191,
   "pullRequests": 1962,
   "pullRequestsMerged": 1845,
   "contributedTo": 35,
-  "contributions": 9848,
+  "contributions": 9850,
   "calendar": [
-    [
-      [
-        "2025-12-14",
-        1
-      ],
-      [
-        "2025-12-15",
-        0
-      ],
-      [
-        "2025-12-16",
-        1
-      ],
-      [
-        "2025-12-17",
-        0
-      ],
-      [
-        "2025-12-18",
-        32
-      ],
-      [
-        "2025-12-19",
-        1
-      ],
-      [
-        "2025-12-20",
-        7
-      ]
-    ],
     [
       [
         "2025-12-21",
@@ -1594,7 +1564,13 @@
       ],
       [
         "2026-12-19",
-        7
+        9
+      ]
+    ],
+    [
+      [
+        "2026-12-20",
+        0
       ]
     ]
   ],
@@ -1602,47 +1578,47 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.41252465422880114
+      "share": 0.41125034437804203
     },
     {
       "name": "Rust",
       "color": "#dea584",
-      "share": 0.271939894914856
+      "share": 0.27435368789235776
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "share": 0.09785654131889522
+      "share": 0.09749050371988685
     },
     {
       "name": "Assembly",
       "color": "#6E4C13",
-      "share": 0.04820802877844462
+      "share": 0.04802770408201494
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "share": 0.03068080896060615
+      "share": 0.030566045762395647
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "share": 0.028106937090426307
+      "share": 0.02800180159688243
     }
   ],
-  "releaseDownloads": 86782,
+  "releaseDownloads": 86875,
   "topDownloads": [
     {
       "repo": "enmity-mod/tweak",
-      "downloads": 72338
+      "downloads": 72363
     },
     {
       "repo": "marioparaschiv/unbound",
-      "downloads": 11197
+      "downloads": 11264
     },
     {
       "repo": "enmity-mod/patcher",
-      "downloads": 2501
+      "downloads": 2502
     },
     {
       "repo": "kernel-addons/pc-compat",
@@ -1655,7 +1631,7 @@
   ],
   "externalMergedPrs": 27,
   "externalRepos": 17,
-  "externalRepoStars": 16970,
+  "externalRepoStars": 16971,
   "topExternalRepos": [
     {
       "repo": "raycast/extensions",
@@ -1667,7 +1643,7 @@
     },
     {
       "repo": "Danny-Dasilva/CycleTLS",
-      "stars": 1549
+      "stars": 1548
     },
     {
       "repo": "sardanioss/httpcloak",
