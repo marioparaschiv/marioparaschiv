@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-19T05:01:39.002Z",
+  "generatedAt": "2026-12-19T11:06:24.413Z",
   "stars": 2047,
   "followers": 191,
   "pullRequests": 1962,
   "pullRequestsMerged": 1845,
   "contributedTo": 35,
-  "contributions": 9842,
+  "contributions": 9846,
   "calendar": [
     [
       [
@@ -1594,7 +1594,7 @@
       ],
       [
         "2026-12-19",
-        1
+        5
       ]
     ]
   ],
@@ -1602,43 +1602,43 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.41328638061847106
+      "share": 0.41286226289601646
     },
     {
       "name": "Rust",
       "color": "#dea584",
-      "share": 0.2699735064226869
+      "share": 0.27072266533115175
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "share": 0.0982587713783679
+      "share": 0.09815793745718758
     },
     {
       "name": "Assembly",
       "color": "#6E4C13",
-      "share": 0.0484061833220374
+      "share": 0.04835650851738369
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "share": 0.030806919524566084
+      "share": 0.030775305222335635
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "share": 0.02822246799745719
+      "share": 0.028193505879636573
     }
   ],
-  "releaseDownloads": 86493,
+  "releaseDownloads": 86662,
   "topDownloads": [
     {
       "repo": "enmity-mod/tweak",
-      "downloads": 72288
+      "downloads": 72310
     },
     {
       "repo": "marioparaschiv/unbound",
-      "downloads": 10960
+      "downloads": 11107
     },
     {
       "repo": "enmity-mod/patcher",
@@ -1655,15 +1655,15 @@
   ],
   "externalMergedPrs": 27,
   "externalRepos": 17,
-  "externalRepoStars": 16967,
+  "externalRepoStars": 16968,
   "topExternalRepos": [
     {
       "repo": "raycast/extensions",
-      "stars": 7901
+      "stars": 7902
     },
     {
       "repo": "Discord-Client-Encyclopedia-Management/Discord3rdparties",
-      "stars": 2715
+      "stars": 2716
     },
     {
       "repo": "Danny-Dasilva/CycleTLS",
