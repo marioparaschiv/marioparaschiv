@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-19T23:05:34.115Z",
-  "stars": 2049,
+  "generatedAt": "2026-12-20T05:05:45.348Z",
+  "stars": 2050,
   "followers": 191,
   "pullRequests": 1962,
   "pullRequestsMerged": 1845,
   "contributedTo": 35,
-  "contributions": 9850,
+  "contributions": 9851,
   "calendar": [
     [
       [
@@ -1570,7 +1570,7 @@
     [
       [
         "2026-12-20",
-        0
+        1
       ]
     ]
   ],
@@ -1578,43 +1578,43 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.41125034437804203
+      "share": 0.41090848985874934
     },
     {
       "name": "Rust",
       "color": "#dea584",
-      "share": 0.27435368789235776
+      "share": 0.2751061877710285
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "share": 0.09749050371988685
+      "share": 0.09735999530363841
     },
     {
       "name": "Assembly",
       "color": "#6E4C13",
-      "share": 0.04802770408201494
+      "share": 0.04796341043948949
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "share": 0.030566045762395647
+      "share": 0.030525127661952867
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "share": 0.02800180159688243
+      "share": 0.027964316194314276
     }
   ],
-  "releaseDownloads": 86875,
+  "releaseDownloads": 86957,
   "topDownloads": [
     {
       "repo": "enmity-mod/tweak",
-      "downloads": 72363
+      "downloads": 72392
     },
     {
       "repo": "marioparaschiv/unbound",
-      "downloads": 11264
+      "downloads": 11317
     },
     {
       "repo": "enmity-mod/patcher",
@@ -1631,11 +1631,11 @@
   ],
   "externalMergedPrs": 27,
   "externalRepos": 17,
-  "externalRepoStars": 16971,
+  "externalRepoStars": 16974,
   "topExternalRepos": [
     {
       "repo": "raycast/extensions",
-      "stars": 7904
+      "stars": 7905
     },
     {
       "repo": "Discord-Client-Encyclopedia-Management/Discord3rdparties",

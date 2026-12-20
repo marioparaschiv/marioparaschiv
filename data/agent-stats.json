@@ -1,48 +1,48 @@
 {
-  "generatedAt": "2026-12-19T23:03:56.137Z",
+  "generatedAt": "2026-12-20T05:04:09.911Z",
   "timeZone": "Europe/London",
-  "sessions": 5209,
+  "sessions": 5228,
   "sessionsBySource": {
-    "pi": 4063,
+    "pi": 4082,
     "claude-code": 1146
   },
   "firstSessionAt": "2026-10-04T03:43:18.711Z",
-  "activeDays": 76,
-  "agentTurns": 363447,
-  "toolCalls": 399476,
+  "activeDays": 77,
+  "agentTurns": 364371,
+  "toolCalls": 401327,
   "tools": {
-    "bash": 260476,
-    "read": 45177,
-    "edit": 39704,
-    "write": 20943,
-    "codemode": 11772,
+    "bash": 260966,
+    "read": 45900,
+    "edit": 39941,
+    "write": 21101,
+    "codemode": 11776,
     "mcp__t3-code__preview_evaluate": 4135,
-    "tool_search": 1682,
+    "tool_search": 1690,
     "mcp__t3-code__preview_snapshot": 1459,
     "mcp__t3-code__preview_act": 1066,
     "mcp__linear__save_issue": 1033,
     "mcp__linear__get_issue": 802,
-    "mcp__t3-code__preview_open": 795
+    "mcp__t3-code__delegate_task": 801
   },
   "tokens": {
-    "input": 21800973,
-    "output": 220197951,
-    "cacheRead": 52259773694,
+    "input": 35044724,
+    "output": 221550672,
+    "cacheRead": 52384659032,
     "cacheWrite": 754110733,
-    "total": 53255883351
+    "total": 53395365161
   },
   "modelTurns": {
-    "claude-opus-5-5": 339411,
+    "claude-opus-5-5": 339412,
     "claude-haiku-5-5": 7041,
     "claude-sonnet-5-5": 4807,
     "deepseek-v4.1-flash": 4150,
     "claude-opus-4-8": 2978,
     "claude-sonnet-4-6": 1240,
+    "gemini-4-neon": 1155,
     "claude-fable-5-2": 1012,
     "swift-qwen4-35b-a3b-abliterated": 896,
     "deepseek-v4.1-flash-free": 534,
     "claude-fable-5": 285,
-    "gemini-4-neon": 232,
     "glm-5.3-flash-free": 216,
     "glm-5.3-flash": 200,
     "qwen4-35b-a3b": 162,
@@ -212,11 +212,11 @@
       884,
       1625,
       1090,
-      1943
+      2337
     ],
     [
-      1561,
-      2405,
+      1892,
+      2604,
       1033,
       1542,
       1968,
@@ -241,10 +241,10 @@
       1574
     ]
   ],
-  "gitCommits": 7230,
+  "gitCommits": 7244,
   "gitPushes": 4058,
   "prsOpened": 1477,
-  "subagents": 1468,
+  "subagents": 1478,
   "longestSessionMs": 22671548,
-  "agentMs": 6090911003
+  "agentMs": 6113215326
 }
