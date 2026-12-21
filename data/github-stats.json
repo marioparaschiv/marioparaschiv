@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-21T11:04:53.623Z",
-  "stars": 2057,
+  "generatedAt": "2026-12-21T17:03:40.800Z",
+  "stars": 2059,
   "followers": 191,
   "pullRequests": 1964,
   "pullRequestsMerged": 1847,
   "contributedTo": 35,
-  "contributions": 9828,
+  "contributions": 9833,
   "calendar": [
     [
       [
@@ -1574,7 +1574,7 @@
       ],
       [
         "2026-12-21",
-        7
+        12
       ]
     ]
   ],
@@ -1610,15 +1610,15 @@
       "share": 0.027666244107944413
     }
   ],
-  "releaseDownloads": 87565,
+  "releaseDownloads": 87660,
   "topDownloads": [
     {
       "repo": "enmity-mod/tweak",
-      "downloads": 72620
+      "downloads": 72642
     },
     {
       "repo": "marioparaschiv/unbound",
-      "downloads": 11692
+      "downloads": 11765
     },
     {
       "repo": "enmity-mod/patcher",
@@ -1635,15 +1635,15 @@
   ],
   "externalMergedPrs": 27,
   "externalRepos": 17,
-  "externalRepoStars": 16990,
+  "externalRepoStars": 16993,
   "topExternalRepos": [
     {
       "repo": "raycast/extensions",
-      "stars": 7907
+      "stars": 7909
     },
     {
       "repo": "Discord-Client-Encyclopedia-Management/Discord3rdparties",
-      "stars": 2719
+      "stars": 2720
     },
     {
       "repo": "Danny-Dasilva/CycleTLS",
