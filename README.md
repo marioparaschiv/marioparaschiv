@@ -1,5 +1,5 @@
 <p align="center">
-<picture><source srcset="cards/tui-dark.svg?v=82a372d5" media="(prefers-color-scheme: dark)"><img src="cards/tui-light.svg?v=02bedcbf" alt="tui"></picture>
+<picture><source srcset="cards/tui-dark.svg?v=a3f1146f" media="(prefers-color-scheme: dark)"><img src="cards/tui-light.svg?v=5b56e13b" alt="tui"></picture>
 </p>
 
 <br>
