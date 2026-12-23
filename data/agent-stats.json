@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-23T11:02:28.400Z",
+  "generatedAt": "2026-12-23T17:00:03.953Z",
   "timeZone": "Europe/London",
-  "sessions": 5234,
+  "sessions": 5237,
   "sessionsBySource": {
-    "pi": 4088,
+    "pi": 4091,
     "claude-code": 1146
   },
   "firstSessionAt": "2026-10-04T03:43:18.711Z",
-  "activeDays": 77,
-  "agentTurns": 364656,
-  "toolCalls": 401845,
+  "activeDays": 78,
+  "agentTurns": 364690,
+  "toolCalls": 401895,
   "tools": {
-    "bash": 261151,
-    "read": 46062,
+    "bash": 261181,
+    "read": 46075,
     "edit": 40015,
     "write": 21128,
     "codemode": 11778,
@@ -25,19 +25,19 @@
     "mcp__t3-code__delegate_task": 801
   },
   "tokens": {
-    "input": 41214634,
-    "output": 221976124,
-    "cacheRead": 52424874051,
+    "input": 41445652,
+    "output": 221994581,
+    "cacheRead": 52425859534,
     "cacheWrite": 754110733,
-    "total": 53442175542
+    "total": 53443410500
   },
   "modelTurns": {
     "claude-opus-5-5": 339412,
     "claude-haiku-5-5": 7041,
     "claude-sonnet-5-5": 4807,
     "deepseek-v4.1-flash": 4150,
-    "claude-opus-4-8": 2978,
-    "gemini-4-neon": 1435,
+    "claude-opus-4-8": 2979,
+    "gemini-4-neon": 1468,
     "claude-sonnet-4-6": 1240,
     "claude-fable-5-2": 1012,
     "swift-qwen4-35b-a3b-abliterated": 896,
@@ -128,8 +128,8 @@
       1638,
       2269,
       3515,
-      4272,
-      2592,
+      4286,
+      2612,
       3961,
       3905,
       2584,
@@ -250,5 +250,5 @@
   "prsOpened": 1477,
   "subagents": 1478,
   "longestSessionMs": 22671548,
-  "agentMs": 6120419281
+  "agentMs": 6121112336
 }
