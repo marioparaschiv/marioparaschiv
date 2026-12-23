@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-23T05:02:40.038Z",
-  "stars": 2063,
+  "generatedAt": "2026-12-23T11:04:13.799Z",
+  "stars": 2064,
   "followers": 191,
   "pullRequests": 1964,
   "pullRequestsMerged": 1847,
   "contributedTo": 35,
-  "contributions": 9849,
+  "contributions": 9867,
   "calendar": [
     [
       [
@@ -1582,7 +1582,7 @@
       ],
       [
         "2026-12-23",
-        2
+        20
       ]
     ]
   ],
@@ -1590,43 +1590,43 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.406235966995772
+      "share": 0.40463883916213944
     },
     {
       "name": "Rust",
       "color": "#dea584",
-      "share": 0.28377800056863944
+      "share": 0.28375294468817897
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "share": 0.09596505242239481
+      "share": 0.09558776318970258
     },
     {
       "name": "Assembly",
       "color": "#6E4C13",
-      "share": 0.04727620603131271
+      "share": 0.047090338332104416
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "share": 0.030087773393412735
+      "share": 0.029969482488020917
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "share": 0.027572441997344356
+      "share": 0.027464040186247117
     }
   ],
-  "releaseDownloads": 88278,
+  "releaseDownloads": 88334,
   "topDownloads": [
     {
       "repo": "enmity-mod/tweak",
-      "downloads": 72854
+      "downloads": 72869
     },
     {
       "repo": "marioparaschiv/unbound",
-      "downloads": 12170
+      "downloads": 12210
     },
     {
       "repo": "enmity-mod/patcher",
@@ -1638,16 +1638,16 @@
     },
     {
       "repo": "marioparaschiv/sideload-fix",
-      "downloads": 108
+      "downloads": 109
     }
   ],
   "externalMergedPrs": 27,
   "externalRepos": 17,
-  "externalRepoStars": 16999,
+  "externalRepoStars": 17003,
   "topExternalRepos": [
     {
       "repo": "raycast/extensions",
-      "stars": 7910
+      "stars": 7911
     },
     {
       "repo": "Discord-Client-Encyclopedia-Management/Discord3rdparties",
