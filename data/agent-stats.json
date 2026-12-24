@@ -1,43 +1,43 @@
 {
-  "generatedAt": "2026-12-24T17:01:06.402Z",
+  "generatedAt": "2026-12-24T23:00:47.372Z",
   "timeZone": "Europe/London",
-  "sessions": 5239,
+  "sessions": 5277,
   "sessionsBySource": {
-    "pi": 4093,
+    "pi": 4131,
     "claude-code": 1146
   },
   "firstSessionAt": "2026-10-04T03:43:18.711Z",
   "activeDays": 79,
-  "agentTurns": 364777,
-  "toolCalls": 402096,
+  "agentTurns": 366444,
+  "toolCalls": 407193,
   "tools": {
-    "bash": 261294,
-    "read": 46131,
-    "edit": 40025,
-    "write": 21128,
-    "codemode": 11778,
+    "bash": 261906,
+    "read": 48632,
+    "edit": 40698,
+    "write": 21948,
+    "codemode": 11802,
     "mcp__t3-code__preview_evaluate": 4135,
-    "tool_search": 1696,
+    "tool_search": 1701,
     "mcp__t3-code__preview_snapshot": 1459,
     "mcp__t3-code__preview_act": 1066,
     "mcp__linear__save_issue": 1033,
-    "mcp__linear__get_issue": 802,
-    "mcp__t3-code__delegate_task": 801
+    "mcp__t3-code__delegate_task": 836,
+    "mcp__linear__get_issue": 802
   },
   "tokens": {
-    "input": 42505704,
-    "output": 222072059,
-    "cacheRead": 52440625791,
+    "input": 56450079,
+    "output": 226613761,
+    "cacheRead": 52714242197,
     "cacheWrite": 754110733,
-    "total": 53459314287
+    "total": 53751416770
   },
   "modelTurns": {
     "claude-opus-5-5": 339412,
     "claude-haiku-5-5": 7041,
     "claude-sonnet-5-5": 4807,
     "deepseek-v4.1-flash": 4150,
+    "gemini-4-neon": 3222,
     "claude-opus-4-8": 2979,
-    "gemini-4-neon": 1555,
     "claude-sonnet-4-6": 1240,
     "claude-fable-5-2": 1012,
     "swift-qwen4-35b-a3b-abliterated": 896,
@@ -158,10 +158,10 @@
       2399,
       2439,
       3407,
-      1249,
-      1302,
-      1471,
-      1726,
+      1276,
+      1504,
+      2242,
+      2393,
       1180,
       1446,
       1955
@@ -245,10 +245,10 @@
       1574
     ]
   ],
-  "gitCommits": 7245,
-  "gitPushes": 4058,
+  "gitCommits": 7292,
+  "gitPushes": 4059,
   "prsOpened": 1477,
-  "subagents": 1478,
+  "subagents": 1513,
   "longestSessionMs": 22671548,
-  "agentMs": 6122685683
+  "agentMs": 6163465765
 }
