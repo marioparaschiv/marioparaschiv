@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-25T17:05:48.932Z",
-  "stars": 2072,
+  "generatedAt": "2026-12-25T23:06:37.138Z",
+  "stars": 2075,
   "followers": 191,
-  "pullRequests": 1975,
-  "pullRequestsMerged": 1847,
+  "pullRequests": 1977,
+  "pullRequestsMerged": 1859,
   "contributedTo": 35,
-  "contributions": 9894,
+  "contributions": 10009,
   "calendar": [
     [
       [
@@ -1586,55 +1586,59 @@
       ],
       [
         "2026-12-24",
-        9
+        53
       ],
       [
         "2026-12-25",
-        16
+        87
+      ],
+      [
+        "2026-12-26",
+        0
       ]
     ]
   ],
   "languages": [
     {
-      "name": "TypeScript",
-      "color": "#3178c6",
-      "share": 0.39603051272095674
-    },
-    {
       "name": "Rust",
       "color": "#dea584",
-      "share": 0.3013866406678853
+      "share": 0.36787211051085256
+    },
+    {
+      "name": "TypeScript",
+      "color": "#3178c6",
+      "share": 0.3351908476077814
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "share": 0.09233123505786138
+      "share": 0.09069537842104132
     },
     {
       "name": "Assembly",
       "color": "#6E4C13",
-      "share": 0.04548604290349313
+      "share": 0.044680154786435756
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "share": 0.028948468295803935
+      "share": 0.0284355807127689
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "share": 0.026528954590554907
+      "share": 0.025913388311112888
     }
   ],
-  "releaseDownloads": 89048,
+  "releaseDownloads": 89151,
   "topDownloads": [
     {
       "repo": "enmity-mod/tweak",
-      "downloads": 73060
+      "downloads": 73080
     },
     {
       "repo": "marioparaschiv/unbound",
-      "downloads": 12724
+      "downloads": 12807
     },
     {
       "repo": "enmity-mod/patcher",
@@ -1651,7 +1655,7 @@
   ],
   "externalMergedPrs": 27,
   "externalRepos": 17,
-  "externalRepoStars": 17015,
+  "externalRepoStars": 17020,
   "topExternalRepos": [
     {
       "repo": "raycast/extensions",
