@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-26T17:03:55.134Z",
+  "generatedAt": "2026-12-26T23:00:16.595Z",
   "timeZone": "Europe/London",
-  "sessions": 5378,
+  "sessions": 5419,
   "sessionsBySource": {
-    "pi": 4232,
+    "pi": 4273,
     "claude-code": 1146
   },
   "firstSessionAt": "2026-10-04T03:43:18.711Z",
   "activeDays": 81,
-  "agentTurns": 371657,
-  "toolCalls": 419935,
+  "agentTurns": 373349,
+  "toolCalls": 424577,
   "tools": {
-    "bash": 264371,
-    "read": 54257,
-    "edit": 42708,
-    "write": 22667,
-    "codemode": 11954,
+    "bash": 265162,
+    "read": 56476,
+    "edit": 43261,
+    "write": 22934,
+    "codemode": 12029,
     "mcp__t3-code__preview_evaluate": 4135,
-    "tool_search": 1746,
+    "tool_search": 1765,
+    "grep": 1678,
     "mcp__t3-code__preview_snapshot": 1459,
-    "grep": 1310,
     "mcp__t3-code__preview_act": 1066,
     "mcp__linear__save_issue": 1033,
-    "mcp__t3-code__delegate_task": 906
+    "mcp__t3-code__delegate_task": 932
   },
   "tokens": {
-    "input": 102528766,
-    "output": 234601326,
-    "cacheRead": 53570867097,
+    "input": 118245969,
+    "output": 237122522,
+    "cacheRead": 53805336945,
     "cacheWrite": 754110733,
-    "total": 54662107922
+    "total": 54914816169
   },
   "modelTurns": {
     "claude-opus-5-5": 339412,
-    "gemini-4-neon": 8387,
+    "gemini-4-neon": 10079,
     "claude-haiku-5-5": 7041,
     "claude-sonnet-5-5": 4807,
     "deepseek-v4.1-flash": 4150,
@@ -210,13 +210,13 @@
       2522,
       1272,
       1662,
-      1119,
-      1379,
-      1219,
+      1234,
+      1721,
+      1261,
       884,
-      1625,
-      1090,
-      2337
+      2129,
+      1773,
+      2343
     ],
     [
       1892,
@@ -245,10 +245,10 @@
       1574
     ]
   ],
-  "gitCommits": 7449,
-  "gitPushes": 4117,
-  "prsOpened": 1490,
-  "subagents": 1585,
+  "gitCommits": 7480,
+  "gitPushes": 4134,
+  "prsOpened": 1496,
+  "subagents": 1619,
   "longestSessionMs": 22671548,
-  "agentMs": 6287171671
+  "agentMs": 6319959293
 }
