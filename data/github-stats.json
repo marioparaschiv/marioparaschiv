@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-26T05:02:50.206Z",
+  "generatedAt": "2026-12-26T11:02:01.688Z",
   "stars": 2076,
   "followers": 191,
-  "pullRequests": 1982,
-  "pullRequestsMerged": 1864,
+  "pullRequests": 1984,
+  "pullRequestsMerged": 1866,
   "contributedTo": 35,
-  "contributions": 10022,
+  "contributions": 10028,
   "calendar": [
     [
       [
@@ -1594,7 +1594,7 @@
       ],
       [
         "2026-12-26",
-        3
+        9
       ]
     ]
   ],
@@ -1602,47 +1602,47 @@
     {
       "name": "Rust",
       "color": "#dea584",
-      "share": 0.36851062037853033
+      "share": 0.3690720796552003
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.3348625475579058
+      "share": 0.33454088659055126
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "share": 0.09059465671891137
+      "share": 0.09051185075219473
     },
     {
       "name": "Assembly",
       "color": "#6E4C13",
-      "share": 0.044630535265354675
+      "share": 0.04458974174892031
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "share": 0.0284040015944025
+      "share": 0.028378039568651436
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "share": 0.025884610212117225
+      "share": 0.02586095097823605
     }
   ],
-  "releaseDownloads": 89228,
+  "releaseDownloads": 89363,
   "topDownloads": [
     {
       "repo": "enmity-mod/tweak",
-      "downloads": 73101
+      "downloads": 73119
     },
     {
       "repo": "marioparaschiv/unbound",
-      "downloads": 12863
+      "downloads": 12978
     },
     {
       "repo": "enmity-mod/patcher",
-      "downloads": 2502
+      "downloads": 2503
     },
     {
       "repo": "kernel-addons/pc-compat",
@@ -1650,16 +1650,16 @@
     },
     {
       "repo": "marioparaschiv/sideload-fix",
-      "downloads": 117
+      "downloads": 118
     }
   ],
   "externalMergedPrs": 27,
   "externalRepos": 17,
-  "externalRepoStars": 17021,
+  "externalRepoStars": 17022,
   "topExternalRepos": [
     {
       "repo": "raycast/extensions",
-      "stars": 7914
+      "stars": 7915
     },
     {
       "repo": "Discord-Client-Encyclopedia-Management/Discord3rdparties",
