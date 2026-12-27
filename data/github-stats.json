@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-27T11:02:39.283Z",
+  "generatedAt": "2026-12-27T17:05:01.289Z",
   "stars": 2075,
   "followers": 191,
   "pullRequests": 1992,
   "pullRequestsMerged": 1874,
   "contributedTo": 35,
-  "contributions": 10058,
+  "contributions": 10060,
   "calendar": [
     [
       [
@@ -1570,7 +1570,7 @@
     [
       [
         "2026-12-27",
-        8
+        10
       ]
     ]
   ],
@@ -1578,43 +1578,43 @@
     {
       "name": "Rust",
       "color": "#dea584",
-      "share": 0.37485465868162193
+      "share": 0.37502291419446077
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.33125511204247643
+      "share": 0.3311653745951576
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "share": 0.0895471579405398
+      "share": 0.08952323380522022
     },
     {
       "name": "Assembly",
       "color": "#6E4C13",
-      "share": 0.04411449565704112
+      "share": 0.044102709675353624
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "share": 0.028075580934193854
+      "share": 0.028068080037315677
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "share": 0.02569099070502291
+      "share": 0.025684126894353124
     }
   ],
-  "releaseDownloads": 89797,
+  "releaseDownloads": 89893,
   "topDownloads": [
     {
       "repo": "enmity-mod/tweak",
-      "downloads": 73232
+      "downloads": 73252
     },
     {
       "repo": "marioparaschiv/unbound",
-      "downloads": 13295
+      "downloads": 13370
     },
     {
       "repo": "enmity-mod/patcher",
@@ -1631,7 +1631,7 @@
   ],
   "externalMergedPrs": 27,
   "externalRepos": 17,
-  "externalRepoStars": 17025,
+  "externalRepoStars": 17024,
   "topExternalRepos": [
     {
       "repo": "raycast/extensions",
