@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-27T17:05:01.289Z",
+  "generatedAt": "2026-12-27T23:06:08.539Z",
   "stars": 2075,
   "followers": 191,
   "pullRequests": 1992,
   "pullRequestsMerged": 1874,
   "contributedTo": 35,
-  "contributions": 10060,
+  "contributions": 10056,
   "calendar": [
     [
       [
@@ -1570,7 +1570,11 @@
     [
       [
         "2026-12-27",
-        10
+        12
+      ],
+      [
+        "2026-12-28",
+        0
       ]
     ]
   ],
@@ -1606,15 +1610,15 @@
       "share": 0.025684126894353124
     }
   ],
-  "releaseDownloads": 89893,
+  "releaseDownloads": 89975,
   "topDownloads": [
     {
       "repo": "enmity-mod/tweak",
-      "downloads": 73252
+      "downloads": 73273
     },
     {
       "repo": "marioparaschiv/unbound",
-      "downloads": 13370
+      "downloads": 13431
     },
     {
       "repo": "enmity-mod/patcher",
@@ -1631,7 +1635,7 @@
   ],
   "externalMergedPrs": 27,
   "externalRepos": 17,
-  "externalRepoStars": 17024,
+  "externalRepoStars": 17025,
   "topExternalRepos": [
     {
       "repo": "raycast/extensions",
