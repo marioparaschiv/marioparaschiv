@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-27T23:06:08.539Z",
-  "stars": 2075,
+  "generatedAt": "2026-12-28T05:03:51.733Z",
+  "stars": 2076,
   "followers": 191,
-  "pullRequests": 1992,
-  "pullRequestsMerged": 1874,
+  "pullRequests": 1997,
+  "pullRequestsMerged": 1879,
   "contributedTo": 35,
-  "contributions": 10056,
+  "contributions": 10068,
   "calendar": [
     [
       [
@@ -1574,7 +1574,7 @@
       ],
       [
         "2026-12-28",
-        0
+        12
       ]
     ]
   ],
@@ -1582,43 +1582,43 @@
     {
       "name": "Rust",
       "color": "#dea584",
-      "share": 0.37502291419446077
+      "share": 0.37520153248603133
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.3311653745951576
+      "share": 0.33128193604430095
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "share": 0.08952323380522022
+      "share": 0.08945062898655382
     },
     {
       "name": "Assembly",
       "color": "#6E4C13",
-      "share": 0.044102709675353624
+      "share": 0.04406694165064573
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "share": 0.028068080037315677
+      "share": 0.028045316361621643
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "share": 0.025684126894353124
+      "share": 0.02565657905044996
     }
   ],
-  "releaseDownloads": 89975,
+  "releaseDownloads": 90042,
   "topDownloads": [
     {
       "repo": "enmity-mod/tweak",
-      "downloads": 73273
+      "downloads": 73298
     },
     {
       "repo": "marioparaschiv/unbound",
-      "downloads": 13431
+      "downloads": 13473
     },
     {
       "repo": "enmity-mod/patcher",
@@ -1635,7 +1635,7 @@
   ],
   "externalMergedPrs": 27,
   "externalRepos": 17,
-  "externalRepoStars": 17025,
+  "externalRepoStars": 17028,
   "topExternalRepos": [
     {
       "repo": "raycast/extensions",
@@ -1651,7 +1651,7 @@
     },
     {
       "repo": "sardanioss/httpcloak",
-      "stars": 1424
+      "stars": 1426
     },
     {
       "repo": "aiko-chan-ai/discord.js-selfbot-v13",
