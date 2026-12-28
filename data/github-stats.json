@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-28T05:03:51.733Z",
-  "stars": 2076,
+  "generatedAt": "2026-12-28T11:06:22.601Z",
+  "stars": 2075,
   "followers": 191,
-  "pullRequests": 1997,
-  "pullRequestsMerged": 1879,
+  "pullRequests": 1998,
+  "pullRequestsMerged": 1880,
   "contributedTo": 35,
-  "contributions": 10068,
+  "contributions": 10071,
   "calendar": [
     [
       [
@@ -1574,7 +1574,7 @@
       ],
       [
         "2026-12-28",
-        12
+        15
       ]
     ]
   ],
@@ -1582,43 +1582,43 @@
     {
       "name": "Rust",
       "color": "#dea584",
-      "share": 0.37520153248603133
+      "share": 0.3775446809435325
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.33128193604430095
+      "share": 0.33022078492512713
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "share": 0.08945062898655382
+      "share": 0.0889486495045625
     },
     {
       "name": "Assembly",
       "color": "#6E4C13",
-      "share": 0.04406694165064573
+      "share": 0.043819646569623345
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "share": 0.028045316361621643
+      "share": 0.02788793151660724
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "share": 0.02565657905044996
+      "share": 0.025512599333288324
     }
   ],
-  "releaseDownloads": 90042,
+  "releaseDownloads": 90108,
   "topDownloads": [
     {
       "repo": "enmity-mod/tweak",
-      "downloads": 73298
+      "downloads": 73312
     },
     {
       "repo": "marioparaschiv/unbound",
-      "downloads": 13473
+      "downloads": 13523
     },
     {
       "repo": "enmity-mod/patcher",
@@ -1630,16 +1630,16 @@
     },
     {
       "repo": "marioparaschiv/sideload-fix",
-      "downloads": 118
+      "downloads": 120
     }
   ],
   "externalMergedPrs": 27,
   "externalRepos": 17,
-  "externalRepoStars": 17028,
+  "externalRepoStars": 17030,
   "topExternalRepos": [
     {
       "repo": "raycast/extensions",
-      "stars": 7915
+      "stars": 7917
     },
     {
       "repo": "Discord-Client-Encyclopedia-Management/Discord3rdparties",
