@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-28T17:04:03.608Z",
+  "generatedAt": "2026-12-28T23:04:38.403Z",
   "timeZone": "Europe/London",
-  "sessions": 5508,
+  "sessions": 5510,
   "sessionsBySource": {
-    "pi": 4362,
+    "pi": 4364,
     "claude-code": 1146
   },
   "firstSessionAt": "2026-10-04T03:43:18.711Z",
   "activeDays": 83,
-  "agentTurns": 376946,
+  "agentTurns": 376949,
   "toolCalls": 434206,
   "tools": {
     "bash": 266312,
@@ -32,8 +32,8 @@
     "total": 55482866403
   },
   "modelTurns": {
-    "claude-opus-5-5": 339413,
-    "gemini-4-neon": 13369,
+    "claude-opus-5-5": 339414,
+    "gemini-4-neon": 13371,
     "claude-haiku-5-5": 7041,
     "claude-sonnet-5-5": 4807,
     "deepseek-v4.1-flash": 4150,
@@ -85,7 +85,7 @@
       2074,
       1413,
       1495,
-      1837,
+      1840,
       1531,
       2906
     ],
@@ -251,5 +251,5 @@
   "prsOpened": 1498,
   "subagents": 1695,
   "longestSessionMs": 22671548,
-  "agentMs": 6394698256
+  "agentMs": 6394708416
 }
