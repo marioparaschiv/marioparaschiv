@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-28T23:06:15.031Z",
+  "generatedAt": "2026-12-29T05:05:43.896Z",
   "stars": 2075,
   "followers": 191,
   "pullRequests": 2000,
   "pullRequestsMerged": 1882,
   "contributedTo": 35,
-  "contributions": 10079,
+  "contributions": 10081,
   "calendar": [
     [
       [
@@ -1578,7 +1578,7 @@
       ],
       [
         "2026-12-29",
-        0
+        2
       ]
     ]
   ],
@@ -1614,15 +1614,15 @@
       "share": 0.02551252827702929
     }
   ],
-  "releaseDownloads": 90306,
+  "releaseDownloads": 90399,
   "topDownloads": [
     {
       "repo": "enmity-mod/tweak",
-      "downloads": 73348
+      "downloads": 73379
     },
     {
       "repo": "marioparaschiv/unbound",
-      "downloads": 13682
+      "downloads": 13741
     },
     {
       "repo": "enmity-mod/patcher",
@@ -1634,12 +1634,12 @@
     },
     {
       "repo": "marioparaschiv/sideload-fix",
-      "downloads": 123
+      "downloads": 126
     }
   ],
   "externalMergedPrs": 27,
   "externalRepos": 17,
-  "externalRepoStars": 17034,
+  "externalRepoStars": 17033,
   "topExternalRepos": [
     {
       "repo": "raycast/extensions",
@@ -1659,7 +1659,7 @@
     },
     {
       "repo": "aiko-chan-ai/discord.js-selfbot-v13",
-      "stars": 1226
+      "stars": 1225
     }
   ]
 }
