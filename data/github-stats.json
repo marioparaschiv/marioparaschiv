@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-29T05:05:43.896Z",
+  "generatedAt": "2026-12-29T11:01:47.591Z",
   "stars": 2075,
   "followers": 191,
   "pullRequests": 2000,
   "pullRequestsMerged": 1882,
   "contributedTo": 35,
-  "contributions": 10081,
+  "contributions": 10083,
   "calendar": [
     [
       [
@@ -1578,7 +1578,7 @@
       ],
       [
         "2026-12-29",
-        2
+        4
       ]
     ]
   ],
@@ -1614,15 +1614,15 @@
       "share": 0.02551252827702929
     }
   ],
-  "releaseDownloads": 90399,
+  "releaseDownloads": 90458,
   "topDownloads": [
     {
       "repo": "enmity-mod/tweak",
-      "downloads": 73379
+      "downloads": 73404
     },
     {
       "repo": "marioparaschiv/unbound",
-      "downloads": 13741
+      "downloads": 13775
     },
     {
       "repo": "enmity-mod/patcher",
@@ -1639,11 +1639,11 @@
   ],
   "externalMergedPrs": 27,
   "externalRepos": 17,
-  "externalRepoStars": 17033,
+  "externalRepoStars": 17032,
   "topExternalRepos": [
     {
       "repo": "raycast/extensions",
-      "stars": 7918
+      "stars": 7917
     },
     {
       "repo": "Discord-Client-Encyclopedia-Management/Discord3rdparties",
