@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-31T11:04:09.661Z",
-  "stars": 2080,
+  "generatedAt": "2026-12-31T17:02:36.522Z",
+  "stars": 2081,
   "followers": 191,
   "pullRequests": 2023,
   "pullRequestsMerged": 1902,
   "contributedTo": 35,
-  "contributions": 10301,
+  "contributions": 10302,
   "calendar": [
     [
       [
@@ -1586,7 +1586,7 @@
       ],
       [
         "2026-12-31",
-        40
+        41
       ]
     ]
   ],
@@ -1594,43 +1594,43 @@
     {
       "name": "Rust",
       "color": "#dea584",
-      "share": 0.3792325091217389
+      "share": 0.38055799710442123
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.3272913283697815
+      "share": 0.327215306921561
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "share": 0.08870545980308217
+      "share": 0.08829671691736996
     },
     {
       "name": "Assembly",
       "color": "#6E4C13",
-      "share": 0.04317728622899104
+      "share": 0.0429783310732471
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "share": 0.02747911714700535
+      "share": 0.02735249705322054
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "share": 0.025421461506822795
+      "share": 0.025304322814814578
     }
   ],
-  "releaseDownloads": 91438,
+  "releaseDownloads": 91513,
   "topDownloads": [
     {
       "repo": "enmity-mod/tweak",
-      "downloads": 73644
+      "downloads": 73665
     },
     {
       "repo": "marioparaschiv/unbound",
-      "downloads": 14511
+      "downloads": 14563
     },
     {
       "repo": "enmity-mod/patcher",
@@ -1642,7 +1642,7 @@
     },
     {
       "repo": "marioparaschiv/sideload-fix",
-      "downloads": 130
+      "downloads": 131
     }
   ],
   "externalMergedPrs": 27,
@@ -1651,11 +1651,11 @@
   "topExternalRepos": [
     {
       "repo": "raycast/extensions",
-      "stars": 7919
+      "stars": 7918
     },
     {
       "repo": "Discord-Client-Encyclopedia-Management/Discord3rdparties",
-      "stars": 2727
+      "stars": 2728
     },
     {
       "repo": "Danny-Dasilva/CycleTLS",
