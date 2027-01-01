@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-31T23:06:41.012Z",
-  "stars": 2081,
+  "generatedAt": "2027-01-01T05:05:02.903Z",
+  "stars": 2082,
   "followers": 191,
   "pullRequests": 2023,
   "pullRequestsMerged": 1902,
   "contributedTo": 35,
-  "contributions": 10303,
+  "contributions": 10306,
   "calendar": [
     [
       [
@@ -1590,7 +1590,7 @@
       ],
       [
         "2027-01-01",
-        0
+        3
       ]
     ]
   ],
@@ -1598,43 +1598,43 @@
     {
       "name": "Rust",
       "color": "#dea584",
-      "share": 0.38100518320906585
+      "share": 0.38155167014237373
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.3270578397975238
+      "share": 0.3266369509315932
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "share": 0.08820591285313632
+      "share": 0.08807444324155947
     },
     {
       "name": "Assembly",
       "color": "#6E4C13",
-      "share": 0.042934132293590534
+      "share": 0.04286572853294081
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "share": 0.02732436783181704
+      "share": 0.027280833948232497
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "share": 0.02527829992931573
+      "share": 0.02523802589358647
     }
   ],
-  "releaseDownloads": 91589,
+  "releaseDownloads": 91695,
   "topDownloads": [
     {
       "repo": "enmity-mod/tweak",
-      "downloads": 73677
+      "downloads": 73709
     },
     {
       "repo": "marioparaschiv/unbound",
-      "downloads": 14627
+      "downloads": 14701
     },
     {
       "repo": "enmity-mod/patcher",
@@ -1651,15 +1651,15 @@
   ],
   "externalMergedPrs": 27,
   "externalRepos": 17,
-  "externalRepoStars": 17041,
+  "externalRepoStars": 17045,
   "topExternalRepos": [
     {
       "repo": "raycast/extensions",
-      "stars": 7918
+      "stars": 7920
     },
     {
       "repo": "Discord-Client-Encyclopedia-Management/Discord3rdparties",
-      "stars": 2729
+      "stars": 2730
     },
     {
       "repo": "Danny-Dasilva/CycleTLS",
