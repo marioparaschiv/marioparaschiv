@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2027-01-01T11:02:37.347Z",
+  "generatedAt": "2027-01-01T17:06:04.568Z",
   "stars": 2081,
-  "followers": 191,
-  "pullRequests": 2039,
-  "pullRequestsMerged": 1918,
+  "followers": 192,
+  "pullRequests": 2045,
+  "pullRequestsMerged": 1924,
   "contributedTo": 35,
-  "contributions": 10383,
+  "contributions": 10419,
   "calendar": [
     [
       [
@@ -1590,7 +1590,7 @@
       ],
       [
         "2027-01-01",
-        80
+        116
       ]
     ]
   ],
@@ -1598,43 +1598,43 @@
     {
       "name": "Rust",
       "color": "#dea584",
-      "share": 0.3801631144206177
+      "share": 0.3772673092420194
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.3205606736041232
+      "share": 0.3177851733106823
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "share": 0.08612604056006552
+      "share": 0.08529516706882743
     },
     {
       "name": "Assembly",
       "color": "#6E4C13",
-      "share": 0.04191744322628601
+      "share": 0.04151305806970947
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "share": 0.026677321191730104
+      "share": 0.026419960248961646
     },
     {
-      "name": "JavaScript",
-      "color": "#f1e05a",
-      "share": 0.024679704597228007
+      "name": "Python",
+      "color": "#3572A5",
+      "share": 0.025937959948774108
     }
   ],
-  "releaseDownloads": 91764,
+  "releaseDownloads": 91863,
   "topDownloads": [
     {
       "repo": "enmity-mod/tweak",
-      "downloads": 73739
+      "downloads": 73763
     },
     {
       "repo": "marioparaschiv/unbound",
-      "downloads": 14739
+      "downloads": 14812
     },
     {
       "repo": "enmity-mod/patcher",
@@ -1651,11 +1651,11 @@
   ],
   "externalMergedPrs": 27,
   "externalRepos": 17,
-  "externalRepoStars": 17046,
+  "externalRepoStars": 17048,
   "topExternalRepos": [
     {
       "repo": "raycast/extensions",
-      "stars": 7920
+      "stars": 7921
     },
     {
       "repo": "Discord-Client-Encyclopedia-Management/Discord3rdparties",
@@ -1667,7 +1667,7 @@
     },
     {
       "repo": "sardanioss/httpcloak",
-      "stars": 1429
+      "stars": 1430
     },
     {
       "repo": "aiko-chan-ai/discord.js-selfbot-v13",
