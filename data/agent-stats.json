@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2027-01-01T05:03:24.166Z",
+  "generatedAt": "2027-01-01T11:00:26.235Z",
   "timeZone": "Europe/London",
-  "sessions": 5740,
+  "sessions": 5750,
   "sessionsBySource": {
-    "pi": 4593,
+    "pi": 4603,
     "claude-code": 1147
   },
   "firstSessionAt": "2026-10-04T03:43:18.711Z",
   "activeDays": 87,
-  "agentTurns": 387541,
-  "toolCalls": 450003,
+  "agentTurns": 387833,
+  "toolCalls": 450638,
   "tools": {
-    "bash": 274635,
-    "read": 63770,
-    "edit": 46819,
-    "write": 25110,
+    "bash": 274855,
+    "read": 63996,
+    "edit": 46892,
+    "write": 25184,
     "codemode": 12535,
     "mcp__t3-code__preview_evaluate": 4190,
-    "grep": 2322,
+    "grep": 2337,
     "tool_search": 1869,
     "mcp__t3-code__preview_snapshot": 1504,
-    "glob": 1310,
-    "websearch": 1148,
+    "glob": 1325,
+    "websearch": 1155,
     "mcp__t3-code__preview_act": 1072
   },
   "tokens": {
-    "input": 148608199,
-    "output": 255356964,
-    "cacheRead": 56271678767,
+    "input": 150777655,
+    "output": 256064409,
+    "cacheRead": 56304651466,
     "cacheWrite": 803094060,
-    "total": 57478737990
+    "total": 57514587590
   },
   "modelTurns": {
     "claude-opus-5-5": 345707,
-    "gemini-4-neon": 13485,
+    "gemini-4-neon": 13602,
     "claude-haiku-5-5": 7041,
     "claude-sonnet-5-5": 4914,
     "deepseek-v4.1-flash": 4152,
@@ -43,7 +43,7 @@
     "claude-fable-5-2": 1012,
     "swift-qwen4-35b-a3b-abliterated": 900,
     "deepseek-v4.1-flash-free": 534,
-    "gemini-helium": 327,
+    "gemini-helium": 502,
     "claude-fable-5": 285,
     "glm-5.3-flash-free": 216,
     "glm-5.3-flash": 200,
@@ -176,8 +176,8 @@
       580,
       1221,
       2169,
-      1870,
-      1815,
+      2108,
+      1869,
       1873,
       1789,
       2155,
@@ -249,10 +249,10 @@
       1574
     ]
   ],
-  "gitCommits": 7987,
+  "gitCommits": 7998,
   "gitPushes": 4227,
   "prsOpened": 1509,
   "subagents": 1739,
   "longestSessionMs": 22671548,
-  "agentMs": 6649174424
+  "agentMs": 6654978650
 }
